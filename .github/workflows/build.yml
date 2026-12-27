@@ -20,6 +20,7 @@ jobs:
           PYTHONUTF8: "1"
         run: |
           $ErrorActionPreference = "Stop"
+          git config --global core.autocrlf false
           git clone --depth 1 https://github.com/FreneticLLC/KeyboardChatterBlocker.git src
           Copy-Item zh_CN_patch.py src/zh_CN_patch.py
           python src/zh_CN_patch.py
